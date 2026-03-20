@@ -290,7 +290,7 @@ Data Source │  60+ RSS feeds · 司法院 API · 政府開放資料
 
 | Repo | 說明 | 狀態 |
 |------|------|------|
-| **policenews-showcase** (本 Repo) | 產品介紹、架構文件 | 🌐 Public |
+| **sonar-ai-platform** (本 Repo) | 產品介紹、架構文件 | 🌐 Public |
 | **tw-news-scraper** | 通用台灣新聞爬蟲框架 | 🌐 Public (Coming Soon) |
 | **policenews** | 主要開發 Repo（商業邏輯） | 🔒 Private |
 
