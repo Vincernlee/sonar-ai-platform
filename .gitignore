@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.*
+
+# Compiled
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Temporary
+*.tmp
+*.log
